@@ -1,0 +1,6 @@
+# Emacs backup files
+*~
+# Executables
+bin/*
+# macOS .DS_Store
+.DS_Store
